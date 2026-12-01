@@ -82,6 +82,13 @@ Strong in **Python & C++**, **ROS2**, **sensor fusion** and **MLOps**.
 - 📘 **Neural Networks and Deep Learning** — DeepLearning.AI
 - 📗 **Supervised Machine Learning: Regression and Classification** — DeepLearning.AI
 
+## 📜 Patents
+
+**[US 2024/0264603 A1 — Assisted Navigation System for Assisted Automation of Mobile Robots](https://patents.google.com/patent/US20240264603A1)**
+*Co-inventor · U.S. application filed Feb 2024, published Aug 2024 · Notice of Allowance mailed Jul 2026*
+
+A sidewalk-perception system that lets a delivery robot cross from one corner to the next on its own while a remote operator supervises. The robot stays on the sidewalk and avoids obstacles using: **semantic segmentation** and **stereo vision** to recognize terrain, **cost-map generation** and **A\* path planning**, with GPS/RTK localization, and **teleoperator handover** at risky points such as street crossings and driveways.
+
 ---
 
 ## 🌍 Languages & working style
